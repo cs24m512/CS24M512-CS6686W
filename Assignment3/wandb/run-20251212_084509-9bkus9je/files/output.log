@@ -1,0 +1,18 @@
+
+==> Pruning with prune_ratio=0.5
+Applied pruning: global threshold=0.0231, sparsity=0.5000
+Sparsity after pruning: 0.5000
+==> Quantizing weights (bits=8) and activations (bits=4)
+
+Dense weights: 8.878 MB
+Compressed weights: 2.497 MB
+Weight Compression Ratio (CR_weights): 3.55x
+
+Dense activations per batch (estimate): 558.246 MB
+Compressed activations per batch (estimate): 69.781 MB
+Activation Compression Ratio (CR_acts): 8.00x
+
+==> Evaluating compressed model...
+Compressed model Test Accuracy: 10.86%
+
+Saved compressed model to: .\checkpoints\compressed_prune0.5_w8_a4.pth

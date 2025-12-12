@@ -1,0 +1,13 @@
+{"time":"2025-12-11T22:47:34.6489895+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-12-11T22:47:35.9006154+05:30","level":"INFO","msg":"stream: created new stream","id":"tk1larob"}
+{"time":"2025-12-11T22:47:35.9016001+05:30","level":"INFO","msg":"handler: started","stream_id":"tk1larob"}
+{"time":"2025-12-11T22:47:35.9027787+05:30","level":"INFO","msg":"stream: started","id":"tk1larob"}
+{"time":"2025-12-11T22:47:35.9027787+05:30","level":"INFO","msg":"writer: started","stream_id":"tk1larob"}
+{"time":"2025-12-11T22:47:35.9029705+05:30","level":"INFO","msg":"sender: started","stream_id":"tk1larob"}
+{"time":"2025-12-11T22:48:06.8452714+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":58}
+{"time":"2025-12-11T22:48:06.8467218+05:30","level":"INFO","msg":"stream: closing","id":"tk1larob"}
+{"time":"2025-12-11T22:48:06.9742292+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":5}
+{"time":"2025-12-11T22:48:07.9113602+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-11T22:48:08.2916428+05:30","level":"INFO","msg":"handler: closed","stream_id":"tk1larob"}
+{"time":"2025-12-11T22:48:08.2949493+05:30","level":"INFO","msg":"sender: closed","stream_id":"tk1larob"}
+{"time":"2025-12-11T22:48:08.2949493+05:30","level":"INFO","msg":"stream: closed","id":"tk1larob"}

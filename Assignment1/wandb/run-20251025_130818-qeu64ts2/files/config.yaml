@@ -1,0 +1,90 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        e:
+            l0v3ydavc2x6xijins6j7frk3ip2r13o:
+                args:
+                    - --use_augment
+                    - --activation
+                    - gelu
+                    - --optimizer
+                    - sgd
+                    - --lr
+                    - "0.1"
+                    - --batch_size
+                    - "128"
+                    - --epochs
+                    - "30"
+                    - --momentum
+                    - "0.9"
+                    - --weight_decay
+                    - "5e-4"
+                    - --seed
+                    - "42"
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 6
+                cpu_count_logical: 12
+                cudaVersion: "12.4"
+                disk:
+                    /:
+                        total: "510133870592"
+                        used: "484913541120"
+                email: cs24m512@smail.iitm.ac.in
+                executable: c:\python311\python.exe
+                gpu: Quadro P620
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Pascal
+                      cudaCores: 512
+                      memoryTotal: "4294967296"
+                      name: Quadro P620
+                      uuid: GPU-d7e7de5e-f762-3a9c-ea9b-10cd9c9de3d0
+                host: NB0016251
+                memory:
+                    total: "16762388480"
+                os: Windows-10-10.0.22631-SP0
+                program: C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py
+                python: CPython 3.11.9
+                root: C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1
+                startedAt: "2025-10-25T07:38:18.265593Z"
+                writerId: l0v3ydavc2x6xijins6j7frk3ip2r13o
+        m: []
+        python_version: 3.11.9
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 1
+                - 16
+                - 61
+            "4": 3.11.9
+            "5": 0.22.2
+            "8":
+                - 3
+            "12": 0.22.2
+            "13": windows-amd64
+activation:
+    value: gelu
+batch_size:
+    value: 128
+dropout:
+    value: 0.3
+epochs:
+    value: 30
+lr:
+    value: 0.1
+momentum:
+    value: 0.9
+optimizer:
+    value: sgd
+seed:
+    value: 42
+use_augment:
+    value: true
+weight_decay:
+    value: 0.0005

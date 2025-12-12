@@ -1,0 +1,33 @@
+C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py:55: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast():
+[001/30] train_loss=2.2724 train_acc=0.1247 val_loss=2.0746 val_acc=0.1910 lr=0.09973
+[002/30] train_loss=1.9175 train_acc=0.2659 val_loss=1.7833 val_acc=0.3389 lr=0.09891
+[003/30] train_loss=1.6651 train_acc=0.3716 val_loss=1.5308 val_acc=0.4291 lr=0.09755
+[004/30] train_loss=1.3980 train_acc=0.4886 val_loss=1.3397 val_acc=0.5132 lr=0.09568
+[005/30] train_loss=1.2525 train_acc=0.5466 val_loss=1.1231 val_acc=0.5933 lr=0.09330
+[006/30] train_loss=1.0712 train_acc=0.6201 val_loss=1.0139 val_acc=0.6376 lr=0.09045
+[007/30] train_loss=0.9420 train_acc=0.6727 val_loss=0.9306 val_acc=0.6701 lr=0.08716
+[008/30] train_loss=0.8542 train_acc=0.7014 val_loss=0.8250 val_acc=0.7168 lr=0.08346
+[009/30] train_loss=0.7761 train_acc=0.7322 val_loss=0.8181 val_acc=0.7183 lr=0.07939
+[010/30] train_loss=0.7175 train_acc=0.7549 val_loss=0.6966 val_acc=0.7579 lr=0.07500
+[011/30] train_loss=0.6450 train_acc=0.7820 val_loss=0.7016 val_acc=0.7630 lr=0.07034
+[012/30] train_loss=0.6133 train_acc=0.7909 val_loss=0.6034 val_acc=0.7912 lr=0.06545
+[013/30] train_loss=0.5655 train_acc=0.8089 val_loss=0.6130 val_acc=0.7880 lr=0.06040
+[014/30] train_loss=0.5299 train_acc=0.8210 val_loss=0.5533 val_acc=0.8159 lr=0.05523
+[015/30] train_loss=0.4996 train_acc=0.8325 val_loss=0.5815 val_acc=0.8036 lr=0.05000
+[016/30] train_loss=0.4579 train_acc=0.8458 val_loss=0.5852 val_acc=0.8031 lr=0.04477
+[017/30] train_loss=0.4239 train_acc=0.8575 val_loss=0.5487 val_acc=0.8167 lr=0.03960
+[018/30] train_loss=0.3977 train_acc=0.8637 val_loss=0.4724 val_acc=0.8414 lr=0.03455
+[019/30] train_loss=0.3625 train_acc=0.8762 val_loss=0.4809 val_acc=0.8398 lr=0.02966
+[020/30] train_loss=0.3350 train_acc=0.8859 val_loss=0.4355 val_acc=0.8533 lr=0.02500
+[021/30] train_loss=0.3106 train_acc=0.8943 val_loss=0.4322 val_acc=0.8504 lr=0.02061
+[022/30] train_loss=0.2864 train_acc=0.9018 val_loss=0.4180 val_acc=0.8617 lr=0.01654
+[023/30] train_loss=0.2646 train_acc=0.9105 val_loss=0.3892 val_acc=0.8688 lr=0.01284
+[024/30] train_loss=0.2404 train_acc=0.9182 val_loss=0.4110 val_acc=0.8655 lr=0.00955
+[025/30] train_loss=0.2258 train_acc=0.9224 val_loss=0.3917 val_acc=0.8715 lr=0.00670
+[026/30] train_loss=0.2066 train_acc=0.9303 val_loss=0.3865 val_acc=0.8735 lr=0.00432
+[027/30] train_loss=0.1967 train_acc=0.9338 val_loss=0.3605 val_acc=0.8813 lr=0.00245
+[028/30] train_loss=0.1814 train_acc=0.9380 val_loss=0.3722 val_acc=0.8808 lr=0.00109
+[029/30] train_loss=0.1785 train_acc=0.9386 val_loss=0.3720 val_acc=0.8783 lr=0.00027
+[030/30] train_loss=0.1739 train_acc=0.9409 val_loss=0.3652 val_acc=0.8774 lr=0.00000
+TEST: loss=0.3546 acc=0.8897

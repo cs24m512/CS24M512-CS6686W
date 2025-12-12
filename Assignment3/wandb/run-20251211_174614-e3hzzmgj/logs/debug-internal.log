@@ -1,0 +1,17 @@
+{"time":"2025-12-11T17:46:20.8248217+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-12-11T17:46:24.2137198+05:30","level":"INFO","msg":"stream: created new stream","id":"e3hzzmgj"}
+{"time":"2025-12-11T17:46:24.2137198+05:30","level":"INFO","msg":"handler: started","stream_id":"e3hzzmgj"}
+{"time":"2025-12-11T17:46:24.2148532+05:30","level":"INFO","msg":"stream: started","id":"e3hzzmgj"}
+{"time":"2025-12-11T17:46:24.2148532+05:30","level":"INFO","msg":"writer: started","stream_id":"e3hzzmgj"}
+{"time":"2025-12-11T17:46:24.2153579+05:30","level":"INFO","msg":"sender: started","stream_id":"e3hzzmgj"}
+{"time":"2025-12-11T17:56:01.6861781+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/cs24m512-iit-madras/cs6686_mobilenet_cifar10/e3hzzmgj/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-12-11T18:03:31.6812683+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/cs24m512-iit-madras/cs6686_mobilenet_cifar10/e3hzzmgj/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-12-11T18:07:46.7001542+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/cs24m512-iit-madras/cs6686_mobilenet_cifar10/e3hzzmgj/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-12-11T18:17:46.6968482+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/cs24m512-iit-madras/cs6686_mobilenet_cifar10/e3hzzmgj/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-12-11T18:40:01.6736381+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/cs24m512-iit-madras/cs6686_mobilenet_cifar10/e3hzzmgj/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-12-11T18:55:07.3215166+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.0000929}],"total_operations":1}}
+{"time":"2025-12-11T18:55:08.530819+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-11T18:55:09.0936353+05:30","level":"INFO","msg":"stream: closing","id":"e3hzzmgj"}
+{"time":"2025-12-11T18:55:09.0936353+05:30","level":"INFO","msg":"handler: closed","stream_id":"e3hzzmgj"}
+{"time":"2025-12-11T18:55:09.0963005+05:30","level":"INFO","msg":"sender: closed","stream_id":"e3hzzmgj"}
+{"time":"2025-12-11T18:55:09.0963005+05:30","level":"INFO","msg":"stream: closed","id":"e3hzzmgj"}

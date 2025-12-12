@@ -1,0 +1,118 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        e:
+            pid33ua2wetd3xjgyso1ls007okrrlyw:
+                args:
+                    - --data_dir
+                    - .\data
+                    - --save_path
+                    - .\checkpoints\mobilenetv2_finetuned.pth
+                    - --epochs
+                    - "30"
+                    - --batch_size
+                    - "128"
+                    - --optimizer
+                    - sgd
+                    - --lr
+                    - "0.01"
+                    - --momentum
+                    - "0.9"
+                    - --weight_decay
+                    - "5e-4"
+                    - --nesterov
+                    - --lr_scheduler
+                    - cosine
+                    - --label_smoothing
+                    - "0.1"
+                    - --pretrained
+                    - --wandb
+                codePath: Assignment3\train.py
+                codePathLocal: train.py
+                cpu_count: 6
+                cpu_count_logical: 12
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "510133870592"
+                        used: "499244482560"
+                email: cs24m512@smail.iitm.ac.in
+                executable: c:\python311\python.exe
+                git:
+                    commit: 83d320d032294a2331b9f6b1f0b40229c8a0991c
+                    remote: https://github.com/cs24m512/CS24M512-CS6686W.git
+                gpu: Quadro P620
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Pascal
+                      cudaCores: 512
+                      memoryTotal: "4294967296"
+                      name: Quadro P620
+                      uuid: GPU-d7e7de5e-f762-3a9c-ea9b-10cd9c9de3d0
+                host: NB0016251
+                memory:
+                    total: "16762388480"
+                os: Windows-10-10.0.22631-SP0
+                program: C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3\train.py
+                python: CPython 3.11.9
+                root: C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3
+                startedAt: "2025-12-11T12:16:14.356052Z"
+                writerId: pid33ua2wetd3xjgyso1ls007okrrlyw
+        m: []
+        python_version: 3.11.9
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 2
+                - 16
+            "4": 3.11.9
+            "5": 0.22.2
+            "8":
+                - 3
+            "12": 0.22.2
+            "13": windows-amd64
+batch_size:
+    value: 128
+data_dir:
+    value: .\data
+epochs:
+    value: 30
+gamma:
+    value: 0.1
+label_smoothing:
+    value: 0.1
+lr:
+    value: 0.01
+lr_scheduler:
+    value: cosine
+milestones:
+    value:
+        - 15
+        - 25
+momentum:
+    value: 0.9
+nesterov:
+    value: true
+num_workers:
+    value: 4
+optimizer:
+    value: sgd
+pretrained:
+    value: true
+save_path:
+    value: .\checkpoints\mobilenetv2_finetuned.pth
+seed:
+    value: 42
+wandb:
+    value: true
+wandb_entity:
+    value: cs24m512-iit-madras
+wandb_project:
+    value: cs6686_mobilenet_cifar10
+weight_decay:
+    value: 0.0005

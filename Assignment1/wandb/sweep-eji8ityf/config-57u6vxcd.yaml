@@ -1,0 +1,20 @@
+wandb_version: 1
+
+activation:
+  value: tanh
+batch_size:
+  value: 64
+dropout:
+  value: 0.4
+epochs:
+  value: 20
+lr:
+  value: 0.1
+momentum:
+  value: 0.9
+optimizer:
+  value: adam
+use_augment:
+  value: true
+weight_decay:
+  value: 0.001

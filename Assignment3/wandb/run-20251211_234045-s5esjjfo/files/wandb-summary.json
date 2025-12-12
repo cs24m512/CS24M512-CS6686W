@@ -1,0 +1,1 @@
+{"compressed_weight_mb":2.3817901611328125,"weight_cr":3.554957621418001,"dense_act_mb":532.384765625,"sparsity":0.30000000000000004,"_step":0,"_wandb":{"runtime":103},"compressed_act_mb":133.09619140625,"dense_weight_mb":8.4671630859375,"_runtime":103,"test_acc":91.51,"act_cr":4,"_timestamp":1.7654767536280131e+09}

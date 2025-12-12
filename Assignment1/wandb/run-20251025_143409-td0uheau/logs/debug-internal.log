@@ -1,0 +1,12 @@
+{"time":"2025-10-25T14:34:12.4699285+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T14:34:13.2173458+05:30","level":"INFO","msg":"stream: created new stream","id":"td0uheau"}
+{"time":"2025-10-25T14:34:13.2173458+05:30","level":"INFO","msg":"handler: started","stream_id":"td0uheau"}
+{"time":"2025-10-25T14:34:13.2184115+05:30","level":"INFO","msg":"stream: started","id":"td0uheau"}
+{"time":"2025-10-25T14:34:13.2184115+05:30","level":"INFO","msg":"writer: started","stream_id":"td0uheau"}
+{"time":"2025-10-25T14:34:13.2184115+05:30","level":"INFO","msg":"sender: started","stream_id":"td0uheau"}
+{"time":"2025-10-25T14:51:31.1318512+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 192.168.31.230:50848->35.186.228.49:443: wsarecv: An existing connection was forcibly closed by the remote host."}
+{"time":"2025-10-25T14:56:39.4578629+05:30","level":"INFO","msg":"stream: closing","id":"td0uheau"}
+{"time":"2025-10-25T14:56:40.6917286+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T14:56:41.0927622+05:30","level":"INFO","msg":"handler: closed","stream_id":"td0uheau"}
+{"time":"2025-10-25T14:56:41.0944671+05:30","level":"INFO","msg":"sender: closed","stream_id":"td0uheau"}
+{"time":"2025-10-25T14:56:41.0944671+05:30","level":"INFO","msg":"stream: closed","id":"td0uheau"}

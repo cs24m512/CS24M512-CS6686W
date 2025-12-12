@@ -1,0 +1,57 @@
+{
+  "os": "Windows-10-10.0.22631-SP0",
+  "python": "CPython 3.11.9",
+  "startedAt": "2025-12-11T18:06:48.919985Z",
+  "args": [
+    "--data_dir",
+    ".\\data",
+    "--checkpoint",
+    ".\\checkpoints\\mobilenetv2_finetuned.pth",
+    "--save_path",
+    ".\\checkpoints\\compressed_prune0.2_w8_a8.pth",
+    "--prune_ratio",
+    "0.2",
+    "--weight_bits",
+    "8",
+    "--act_bits",
+    "8",
+    "--batch_size",
+    "256",
+    "--wandb"
+  ],
+  "program": "C:\\github_pr_setup\\IITM_Mtech\\CS24M512-CS6686W\\Assignment3\\compress.py",
+  "codePath": "Assignment3\\compress.py",
+  "codePathLocal": "compress.py",
+  "git": {
+    "remote": "https://github.com/cs24m512/CS24M512-CS6686W.git",
+    "commit": "83d320d032294a2331b9f6b1f0b40229c8a0991c"
+  },
+  "email": "cs24m512@smail.iitm.ac.in",
+  "root": "C:\\github_pr_setup\\IITM_Mtech\\CS24M512-CS6686W\\Assignment3",
+  "host": "NB0016251",
+  "executable": "c:\\python311\\python.exe",
+  "cpu_count": 6,
+  "cpu_count_logical": 12,
+  "gpu": "Quadro P620",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "510133870592",
+      "used": "499573207040"
+    }
+  },
+  "memory": {
+    "total": "16762388480"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "Quadro P620",
+      "memoryTotal": "4294967296",
+      "cudaCores": 512,
+      "architecture": "Pascal",
+      "uuid": "GPU-d7e7de5e-f762-3a9c-ea9b-10cd9c9de3d0"
+    }
+  ],
+  "cudaVersion": "12.8",
+  "writerId": "svc4ijmgkb6bo5186rd477g8vnmtw0ku"
+}

@@ -1,0 +1,10 @@
+# Python venvs
+.venv/
+Assignment3/.venv/
+
+# Datasets / large files
+Assignment3/data/
+*.tar.gz
+
+# Binary libs
+*.dll

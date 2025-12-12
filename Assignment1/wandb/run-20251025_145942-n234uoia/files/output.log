@@ -1,0 +1,22 @@
+C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py:55: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast():
+[001/30] train_loss=nan train_acc=0.1000 val_loss=563256403632848896.0000 val_acc=0.0980 lr=0.09973
+[002/30] train_loss=nan train_acc=0.1004 val_loss=563648903514161152.0000 val_acc=0.0980 lr=0.09891
+[003/30] train_loss=nan train_acc=0.1003 val_loss=563122127493293696.0000 val_acc=0.0980 lr=0.09755
+[004/30] train_loss=nan train_acc=0.1003 val_loss=563819772775078272.0000 val_acc=0.0980 lr=0.09568
+[005/30] train_loss=nan train_acc=0.1002 val_loss=563897822638768128.0000 val_acc=0.0980 lr=0.09330
+[006/30] train_loss=nan train_acc=0.1005 val_loss=562964169763061760.0000 val_acc=0.0980 lr=0.09045
+[007/30] train_loss=nan train_acc=0.1003 val_loss=564110057588706496.0000 val_acc=0.0980 lr=0.08716
+Traceback (most recent call last):
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 176, in <module>
+    main()
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 139, in main
+    tr_loss, tr_acc = train_one_epoch(model, train_loader, optimizer, device, epoch, scaler=scaler)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 52, in train_one_epoch
+    x, y = x.to(device), y.to(device)
+           ^^^^^^^^^^^^
+RuntimeError: CUDA error: unknown error
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.

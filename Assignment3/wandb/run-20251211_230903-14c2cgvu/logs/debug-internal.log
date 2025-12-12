@@ -1,0 +1,13 @@
+{"time":"2025-12-11T23:09:06.2140733+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-12-11T23:09:07.9955377+05:30","level":"INFO","msg":"stream: created new stream","id":"14c2cgvu"}
+{"time":"2025-12-11T23:09:07.9955377+05:30","level":"INFO","msg":"handler: started","stream_id":"14c2cgvu"}
+{"time":"2025-12-11T23:09:07.9968795+05:30","level":"INFO","msg":"stream: started","id":"14c2cgvu"}
+{"time":"2025-12-11T23:09:07.9968795+05:30","level":"INFO","msg":"sender: started","stream_id":"14c2cgvu"}
+{"time":"2025-12-11T23:09:07.9968795+05:30","level":"INFO","msg":"writer: started","stream_id":"14c2cgvu"}
+{"time":"2025-12-11T23:10:24.7413108+05:30","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/cs24m512-iit-madras/cs6686_mobilenet_cifar10/14c2cgvu/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}
+{"time":"2025-12-11T23:10:49.0540155+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.0036313}],"total_operations":1}}
+{"time":"2025-12-11T23:10:50.9800951+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-11T23:10:51.4686148+05:30","level":"INFO","msg":"stream: closing","id":"14c2cgvu"}
+{"time":"2025-12-11T23:10:51.4686148+05:30","level":"INFO","msg":"handler: closed","stream_id":"14c2cgvu"}
+{"time":"2025-12-11T23:10:51.4806013+05:30","level":"INFO","msg":"sender: closed","stream_id":"14c2cgvu"}
+{"time":"2025-12-11T23:10:51.4806013+05:30","level":"INFO","msg":"stream: closed","id":"14c2cgvu"}

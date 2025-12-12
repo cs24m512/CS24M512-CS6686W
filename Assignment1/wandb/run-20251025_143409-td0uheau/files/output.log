@@ -1,0 +1,53 @@
+C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py:55: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast():
+[001/30] train_loss=nan train_acc=0.1000 val_loss=446576794.4000 val_acc=0.0980 lr=0.09973
+[002/30] train_loss=nan train_acc=0.1004 val_loss=446894616.8000 val_acc=0.0980 lr=0.09891
+[003/30] train_loss=nan train_acc=0.1003 val_loss=446557617.6000 val_acc=0.0980 lr=0.09755
+[004/30] train_loss=nan train_acc=0.1003 val_loss=447261767.2000 val_acc=0.0980 lr=0.09568
+[005/30] train_loss=nan train_acc=0.1002 val_loss=447417853.6000 val_acc=0.0980 lr=0.09330
+[006/30] train_loss=nan train_acc=0.1005 val_loss=446704382.4000 val_acc=0.0980 lr=0.09045
+[007/30] train_loss=nan train_acc=0.1003 val_loss=447189494.4000 val_acc=0.0980 lr=0.08716
+[008/30] train_loss=nan train_acc=0.1003 val_loss=447463960.8000 val_acc=0.0980 lr=0.08346
+[009/30] train_loss=nan train_acc=0.1003 val_loss=446714394.4000 val_acc=0.0980 lr=0.07939
+[010/30] train_loss=nan train_acc=0.1002 val_loss=447556691.2000 val_acc=0.0980 lr=0.07500
+[011/30] train_loss=nan train_acc=0.1003 val_loss=446302740.8000 val_acc=0.0980 lr=0.07034
+[012/30] train_loss=nan train_acc=0.1003 val_loss=447569014.4000 val_acc=0.0980 lr=0.06545
+[013/30] train_loss=nan train_acc=0.1003 val_loss=446665801.6000 val_acc=0.0980 lr=0.06040
+[014/30] train_loss=nan train_acc=0.1003 val_loss=447373150.4000 val_acc=0.0980 lr=0.05523
+[015/30] train_loss=nan train_acc=0.1003 val_loss=447343017.6000 val_acc=0.0980 lr=0.05000
+[016/30] train_loss=nan train_acc=0.1003 val_loss=447775084.0000 val_acc=0.0980 lr=0.04477
+[017/30] train_loss=nan train_acc=0.1003 val_loss=447116034.4000 val_acc=0.0980 lr=0.03960
+[018/30] train_loss=nan train_acc=0.1002 val_loss=447608944.8000 val_acc=0.0980 lr=0.03455
+[019/30] train_loss=nan train_acc=0.1002 val_loss=446910274.4000 val_acc=0.0980 lr=0.02966
+[020/30] train_loss=nan train_acc=0.1003 val_loss=446463587.2000 val_acc=0.0980 lr=0.02500
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x000002258FD832E0>
+Traceback (most recent call last):
+  File "c:\python311\Lib\site-packages\torch\utils\data\dataloader.py", line 1618, in __del__
+    self._shutdown_workers()
+  File "c:\python311\Lib\site-packages\torch\utils\data\dataloader.py", line 1582, in _shutdown_workers
+    w.join(timeout=_utils.MP_STATUS_CHECK_INTERVAL)
+  File "c:\python311\Lib\multiprocessing\process.py", line 149, in join
+    res = self._popen.wait(timeout)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\multiprocessing\popen_spawn_win32.py", line 112, in wait
+    res = _winapi.WaitForSingleObject(int(self._handle), msecs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt:
+Traceback (most recent call last):
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 176, in <module>
+    main()
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 139, in main
+    tr_loss, tr_acc = train_one_epoch(model, train_loader, optimizer, device, epoch, scaler=scaler)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 59, in train_one_epoch
+    scaler.step(optimizer)
+  File "c:\python311\Lib\site-packages\torch\amp\grad_scaler.py", line 457, in step
+    retval = self._maybe_opt_step(optimizer, optimizer_state, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\amp\grad_scaler.py", line 351, in _maybe_opt_step
+    if not sum(v.item() for v in optimizer_state["found_inf_per_device"].values()):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\amp\grad_scaler.py", line 351, in <genexpr>
+    if not sum(v.item() for v in optimizer_state["found_inf_per_device"].values()):
+               ^^^^^^^^
+KeyboardInterrupt

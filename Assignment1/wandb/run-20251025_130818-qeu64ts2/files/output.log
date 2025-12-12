@@ -1,0 +1,31 @@
+C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py:55: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast():
+[001/30] train_loss=2.3045 train_acc=0.0998 val_loss=2.3080 val_acc=0.0965 lr=0.09973
+[002/30] train_loss=2.3043 train_acc=0.1005 val_loss=2.3035 val_acc=0.1031 lr=0.09891
+[003/30] train_loss=2.3044 train_acc=0.1028 val_loss=2.3029 val_acc=0.1031 lr=0.09755
+[004/30] train_loss=2.3044 train_acc=0.0985 val_loss=2.3043 val_acc=0.0969 lr=0.09568
+[005/30] train_loss=2.3043 train_acc=0.0991 val_loss=2.3034 val_acc=0.0996 lr=0.09330
+[006/30] train_loss=2.3044 train_acc=0.1000 val_loss=2.3050 val_acc=0.0980 lr=0.09045
+[007/30] train_loss=2.3045 train_acc=0.0977 val_loss=2.3044 val_acc=0.0980 lr=0.08716
+[008/30] train_loss=2.3043 train_acc=0.0998 val_loss=2.3046 val_acc=0.0980 lr=0.08346
+[009/30] train_loss=2.3042 train_acc=0.0981 val_loss=2.3050 val_acc=0.0965 lr=0.07939
+[010/30] train_loss=2.3042 train_acc=0.1031 val_loss=2.3039 val_acc=0.1031 lr=0.07500
+[011/30] train_loss=2.3041 train_acc=0.0978 val_loss=2.3044 val_acc=0.0980 lr=0.07034
+[012/30] train_loss=2.3040 train_acc=0.0983 val_loss=2.3052 val_acc=0.0957 lr=0.06545
+[013/30] train_loss=2.3037 train_acc=0.0983 val_loss=2.3035 val_acc=0.1104 lr=0.06040
+Traceback (most recent call last):
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 176, in <module>
+    main()
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 140, in main
+    val_loss, val_acc = evaluate(model, val_loader, device) if val_loader is not None else (float("nan"), float("nan"))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 81, in evaluate
+    acc = accuracy(logits, y)
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py", line 46, in accuracy
+    return (preds == targets).float().mean().item()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

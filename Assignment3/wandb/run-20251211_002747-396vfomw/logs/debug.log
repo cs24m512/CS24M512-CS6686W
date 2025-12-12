@@ -1,0 +1,51 @@
+2025-12-11 00:27:47,286 INFO    MainThread:27360 [wandb_setup.py:_flush():81] Current SDK version is 0.22.2
+2025-12-11 00:27:47,286 INFO    MainThread:27360 [wandb_setup.py:_flush():81] Configure stats pid to 27360
+2025-12-11 00:27:47,286 INFO    MainThread:27360 [wandb_setup.py:_flush():81] Loading settings from C:\Users\dichiluk\.config\wandb\settings
+2025-12-11 00:27:47,286 INFO    MainThread:27360 [wandb_setup.py:_flush():81] Loading settings from C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3\wandb\settings
+2025-12-11 00:27:47,286 INFO    MainThread:27360 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-12-11 00:27:47,286 INFO    MainThread:27360 [wandb_init.py:setup_run_log_directory():705] Logging user logs to C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3\wandb\run-20251211_002747-396vfomw\logs\debug.log
+2025-12-11 00:27:47,287 INFO    MainThread:27360 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3\wandb\run-20251211_002747-396vfomw\logs\debug-internal.log
+2025-12-11 00:27:47,287 INFO    MainThread:27360 [wandb_init.py:init():832] calling init triggers
+2025-12-11 00:27:47,287 INFO    MainThread:27360 [wandb_init.py:init():837] wandb.init called with sweep_config: {}
+config: {'data_dir': '.\\data', 'save_path': '.\\checkpoints\\baseline_mobilenetv2.pth', 'num_workers': 4, 'epochs': 200, 'batch_size': 128, 'label_smoothing': 0.1, 'seed': 42, 'optimizer': 'sgd', 'lr': 0.1, 'weight_decay': 0.0005, 'momentum': 0.9, 'nesterov': True, 'lr_scheduler': 'multistep', 'milestones': [100, 150], 'gamma': 0.1, 'wandb': True, 'wandb_project': 'cs6686_mobilenet_cifar10', 'wandb_entity': 'cs24m512-iit-madras', '_wandb': {}}
+2025-12-11 00:27:47,287 INFO    MainThread:27360 [wandb_init.py:init():880] starting backend
+2025-12-11 00:27:49,765 INFO    MainThread:27360 [wandb_init.py:init():883] sending inform_init request
+2025-12-11 00:27:49,850 INFO    MainThread:27360 [wandb_init.py:init():891] backend started and connected
+2025-12-11 00:27:49,852 INFO    MainThread:27360 [wandb_init.py:init():961] updated telemetry
+2025-12-11 00:27:50,289 INFO    MainThread:27360 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-12-11 00:27:53,557 INFO    MainThread:27360 [wandb_init.py:init():1036] starting run threads in backend
+2025-12-11 00:27:53,664 INFO    MainThread:27360 [wandb_run.py:_console_start():2509] atexit reg
+2025-12-11 00:27:53,664 INFO    MainThread:27360 [wandb_run.py:_redirect():2357] redirect: wrap_raw
+2025-12-11 00:27:53,665 INFO    MainThread:27360 [wandb_run.py:_redirect():2426] Wrapping output streams.
+2025-12-11 00:27:53,669 INFO    MainThread:27360 [wandb_run.py:_redirect():2449] Redirects installed.
+2025-12-11 00:27:53,674 INFO    MainThread:27360 [wandb_init.py:init():1076] run started, returning control to user process
+2025-12-11 04:41:26,307 ERROR   wandb-AsyncioManager-main:27360 [service_client.py:_forward_responses():77] Error reading server response.
+Traceback (most recent call last):
+  File "c:\python311\Lib\asyncio\windows_events.py", line 494, in finish_recv
+    return ov.getresult()
+           ^^^^^^^^^^^^^^
+OSError: [WinError 64] The specified network name is no longer available
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\python311\Lib\site-packages\wandb\sdk\lib\service\service_client.py", line 73, in _forward_responses
+    while response := await self._read_server_response():
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\wandb\sdk\lib\service\service_client.py", line 87, in _read_server_response
+    header = await self._reader.readexactly(_HEADER_BYTE_INT_LEN)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\asyncio\streams.py", line 750, in readexactly
+    await self._wait_for_data('readexactly')
+  File "c:\python311\Lib\asyncio\streams.py", line 543, in _wait_for_data
+    await self._waiter
+  File "c:\python311\Lib\asyncio\proactor_events.py", line 286, in _loop_reading
+    length = fut.result()
+             ^^^^^^^^^^^^
+  File "c:\python311\Lib\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\asyncio\windows_events.py", line 498, in finish_recv
+    raise ConnectionResetError(*exc.args)
+ConnectionResetError: [WinError 64] The specified network name is no longer available
+2025-12-11 04:41:26,381 INFO    wandb-AsyncioManager-main:27360 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

@@ -1,0 +1,22 @@
+C:\Users\dichiluk\OneDrive - Silicon Laboratories Inc\Divya\mtech\SystemDesign4DeepLearning\Assignment1\train.py:55: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast():
+[001/30] train_loss=nan train_acc=0.1000 val_loss=563256403632848896.0000 val_acc=0.0980 lr=0.09973
+[002/30] train_loss=nan train_acc=0.1004 val_loss=563648903514161152.0000 val_acc=0.0980 lr=0.09891
+[003/30] train_loss=nan train_acc=0.1003 val_loss=563122127493293696.0000 val_acc=0.0980 lr=0.09755
+[004/30] train_loss=nan train_acc=0.1003 val_loss=563819772775078272.0000 val_acc=0.0980 lr=0.09568
+[005/30] train_loss=nan train_acc=0.1002 val_loss=563897822638768128.0000 val_acc=0.0980 lr=0.09330
+[006/30] train_loss=nan train_acc=0.1005 val_loss=562964169763061760.0000 val_acc=0.0980 lr=0.09045
+[007/30] train_loss=nan train_acc=0.1003 val_loss=564110057588706496.0000 val_acc=0.0980 lr=0.08716
+[008/30] train_loss=nan train_acc=0.1003 val_loss=563932831776191296.0000 val_acc=0.0980 lr=0.08346
+[009/30] train_loss=nan train_acc=0.1003 val_loss=563007079922322624.0000 val_acc=0.0980 lr=0.07939
+[010/30] train_loss=nan train_acc=0.1002 val_loss=563871668005922432.0000 val_acc=0.0980 lr=0.07500
+[011/30] train_loss=nan train_acc=0.1003 val_loss=562893412753840512.0000 val_acc=0.0980 lr=0.07034
+[012/30] train_loss=nan train_acc=0.1003 val_loss=563919372207679104.0000 val_acc=0.0980 lr=0.06545
+[013/30] train_loss=nan train_acc=0.1003 val_loss=562571229218104960.0000 val_acc=0.0980 lr=0.06040
+[014/30] train_loss=nan train_acc=0.1003 val_loss=564059064300994560.0000 val_acc=0.0980 lr=0.05523
+[015/30] train_loss=nan train_acc=0.1003 val_loss=563722222900871168.0000 val_acc=0.0980 lr=0.05000
+[016/30] train_loss=nan train_acc=0.1003 val_loss=564760788083723456.0000 val_acc=0.0980 lr=0.04477
+[017/30] train_loss=nan train_acc=0.1003 val_loss=563373258526058112.0000 val_acc=0.0980 lr=0.03960
+[018/30] train_loss=nan train_acc=0.1002 val_loss=564313409687283328.0000 val_acc=0.0980 lr=0.03455
+[019/30] train_loss=nan train_acc=0.1002 val_loss=563742882552558400.0000 val_acc=0.0980 lr=0.02966
+[020/30] train_loss=nan train_acc=0.1003 val_loss=562961080822582464.0000 val_acc=0.0980 lr=0.02500

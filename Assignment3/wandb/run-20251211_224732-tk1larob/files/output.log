@@ -1,0 +1,58 @@
+
+==> Pruning with prune_ratio=0.5
+Applied pruning: global threshold=0.0231, sparsity=0.5000
+Sparsity after pruning: 0.5000
+==> Quantizing weights (bits=8) and activations (bits=8)
+
+Dense weights: 8.878 MB
+Compressed weights: 2.497 MB
+Weight Compression Ratio (CR_weights): 3.55x
+Traceback (most recent call last):
+  File "C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3\compress.py", line 224, in <module>
+    main()
+  File "C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3\compress.py", line 172, in main
+    _ = model(x)
+        ^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3\models\mobilenetv2_cifar.py", line 32, in forward
+    return self.model(x)
+           ^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torchvision\models\mobilenetv2.py", line 174, in forward
+    return self._forward_impl(x)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torchvision\models\mobilenetv2.py", line 170, in _forward_impl
+    x = self.classifier(x)
+        ^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\container.py", line 250, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\module.py", line 1845, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "c:\python311\Lib\site-packages\torch\nn\modules\module.py", line 1793, in inner
+    result = forward_call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3\compression\quantization.py", line 82, in forward
+    return nn.functional.linear(x, w, self.module.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)

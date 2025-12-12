@@ -1,0 +1,55 @@
+{
+  "os": "Windows-10-10.0.22631-SP0",
+  "python": "CPython 3.11.9",
+  "startedAt": "2025-10-25T02:47:43.180989Z",
+  "args": [
+    "--use_augment",
+    "--activation",
+    "relu",
+    "--optimizer",
+    "sgd",
+    "--lr",
+    "0.1",
+    "--batch_size",
+    "128",
+    "--epochs",
+    "30",
+    "--momentum",
+    "0.9",
+    "--weight_decay",
+    "5e-4",
+    "--seed",
+    "42"
+  ],
+  "program": "C:\\Users\\dichiluk\\OneDrive - Silicon Laboratories Inc\\Divya\\mtech\\SystemDesign4DeepLearning\\Assignment1\\train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "email": "cs24m512@smail.iitm.ac.in",
+  "root": "C:\\Users\\dichiluk\\OneDrive - Silicon Laboratories Inc\\Divya\\mtech\\SystemDesign4DeepLearning\\Assignment1",
+  "host": "NB0016251",
+  "executable": "c:\\python311\\python.exe",
+  "cpu_count": 6,
+  "cpu_count_logical": 12,
+  "gpu": "Quadro P620",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "510133870592",
+      "used": "484276187136"
+    }
+  },
+  "memory": {
+    "total": "16762388480"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "Quadro P620",
+      "memoryTotal": "4294967296",
+      "cudaCores": 512,
+      "architecture": "Pascal",
+      "uuid": "GPU-d7e7de5e-f762-3a9c-ea9b-10cd9c9de3d0"
+    }
+  ],
+  "cudaVersion": "12.4",
+  "writerId": "jz056a2fnysm7my2p1anpetbp8avbbd1"
+}

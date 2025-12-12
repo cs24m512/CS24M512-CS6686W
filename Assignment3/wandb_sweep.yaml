@@ -1,0 +1,12 @@
+program: compress.py
+method: grid
+metric:
+  name: model_cr
+  goal: maximize
+parameters:
+  prune_ratio:
+    values: [0.3, 0.5, 0.7]
+  weight_bits:
+    values: [8, 4]
+  act_bits:
+    values: [8, 4]

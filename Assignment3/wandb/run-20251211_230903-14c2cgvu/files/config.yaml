@@ -1,0 +1,78 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        e:
+            t5s31mjtwrzpyabmmla6vlliyrq8diy0:
+                args:
+                    - --data_dir
+                    - .\data
+                    - --checkpoint
+                    - .\checkpoints\mobilenetv2_finetuned.pth
+                    - --save_path
+                    - .\checkpoints\compressed_prune0.5_w8_a8.pth
+                    - --prune_ratio
+                    - "0.5"
+                    - --weight_bits
+                    - "8"
+                    - --act_bits
+                    - "8"
+                    - --batch_size
+                    - "256"
+                    - --wandb
+                codePath: Assignment3\compress.py
+                codePathLocal: compress.py
+                cpu_count: 6
+                cpu_count_logical: 12
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "510133870592"
+                        used: "499532333056"
+                email: cs24m512@smail.iitm.ac.in
+                executable: c:\python311\python.exe
+                git:
+                    commit: 83d320d032294a2331b9f6b1f0b40229c8a0991c
+                    remote: https://github.com/cs24m512/CS24M512-CS6686W.git
+                gpu: Quadro P620
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Pascal
+                      cudaCores: 512
+                      memoryTotal: "4294967296"
+                      name: Quadro P620
+                      uuid: GPU-d7e7de5e-f762-3a9c-ea9b-10cd9c9de3d0
+                host: NB0016251
+                memory:
+                    total: "16762388480"
+                os: Windows-10-10.0.22631-SP0
+                program: C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3\compress.py
+                python: CPython 3.11.9
+                root: C:\github_pr_setup\IITM_Mtech\CS24M512-CS6686W\Assignment3
+                startedAt: "2025-12-11T17:39:03.751532Z"
+                writerId: t5s31mjtwrzpyabmmla6vlliyrq8diy0
+        m: []
+        python_version: 3.11.9
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 2
+                - 16
+            "4": 3.11.9
+            "5": 0.22.2
+            "8":
+                - 3
+            "12": 0.22.2
+            "13": windows-amd64
+act_bits:
+    value: 8
+checkpoint:
+    value: .\checkpoints\mobilenetv2_finetuned.pth
+prune_ratio:
+    value: 0.5
+weight_bits:
+    value: 8
